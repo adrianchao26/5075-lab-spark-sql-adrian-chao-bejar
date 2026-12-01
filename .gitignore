@@ -1,0 +1,13 @@
+metastore_db/
+spark-warehouse/
+derby.log
+
+checkpoints/
+logs/
+*.log
+*.csv
+
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
