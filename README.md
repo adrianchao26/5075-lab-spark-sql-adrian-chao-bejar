@@ -1,8 +1,8 @@
-#Laboratorio de pruebas Apache Spark SQL 
+# Laboratorio de pruebas Apache Spark SQL 
 
 El proyecto crea un entorno de Spark para observar como funciona el procesamiento *batch* de telemetría logística en HDFS y la detección de alertas en streaming desde Apache Kafka.
 
-##Estructura del proyecto
+## Estructura del proyecto
 
 ```text
 5075-lab-spark-sql-Adrian-Chao-Bejar/
@@ -17,7 +17,7 @@ El proyecto crea un entorno de Spark para observar como funciona el procesamient
 └── README.md
 ```
 
-##Instrucciones de ejecución
+## Instrucciones de ejecución
 
 * **Programas requerido:** Docker Desktop (con soporte WSL2 activo), Visual Studio Code y terminal **PowerShell**.
 * **Puertos requeridos:** 4040:4040
@@ -147,7 +147,7 @@ Para apagar los contenedores conservando los volúmenes de datos:
 docker compose down
 ```
 
-##Conclusiones técnicas
+## Conclusiones técnicas
 
 *Apache Spark* es una gran herramienta para integrar el almacenamiento distribuido y la lectura de eventos en tiempo real en una misma interfaz.
 En batch al usar *Catalyst* junto al almacenamiento *Parquet* reduce de forma significativa la latencia de lecturas y trafico en la red. 
