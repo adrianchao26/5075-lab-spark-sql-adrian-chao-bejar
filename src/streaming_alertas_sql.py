@@ -48,7 +48,7 @@ def main() -> None:
         .format("parquet")
         .option("path", "hdfs://namenode:9000/datos/alertas_termicas/")
         .option("checkpointLocation", "hdfs://namenode:9000/checkpoints/alertas_termicas/")
-        .trigger(processingTime="10 seconds")
+        .trigger(processingTime="10 seconds")   
         .start()
     )
 
