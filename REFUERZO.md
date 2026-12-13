@@ -1,7 +1,7 @@
 # Misión de Refuerzo: Cuarentena de Datos, Enriquecimiento Stream-Static y Optimización de Joins en Spark SQL
 
 **Módulo:** 5075 – Big Data Aplicado (IABD – RD 279/2021)  
-**Autor:** Adrián Chao Béjar  
+**Autor:** Adrián Chao Béjar  y Carlos Álvarez Domínguez
 **Repositorio:** `5075-lab-spark-sql-Adrian-Chao-Bejar`  
 
 ---
